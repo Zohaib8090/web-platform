@@ -7,9 +7,50 @@ import Header from "@/components/header";
 import { cn } from "@/lib/utils";
 import { SearchProvider } from "@/context/search-provider";
 
+const SITE_URL = "https://web-platform-xi-inky.vercel.app";
+const DESCRIPTION =
+  "Your universe of streaming. An open source movie streaming web app.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "StreamVerse",
-  description: "Your universe of streaming.",
+  applicationName: "StreamVerse",
+  description: DESCRIPTION,
+  alternates: { canonical: "/" },
+  icons: {
+    icon: [{ url: "/favicon-32.png", type: "image/png", sizes: "32x32" }],
+    apple: "/apple-touch-icon.png",
+  },
+  openGraph: {
+    type: "website",
+    siteName: "StreamVerse",
+    locale: "en_US",
+    url: "/",
+    title: "StreamVerse",
+    description: DESCRIPTION,
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "StreamVerse: your universe of streaming",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "StreamVerse",
+    description: DESCRIPTION,
+    images: ["/og-image.png"],
+  },
+};
+
+const siteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "StreamVerse",
+  url: `${SITE_URL}/`,
 };
 
 export default function RootLayout({
@@ -20,6 +61,10 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
