@@ -237,7 +237,7 @@ function SearchResults() {
         )}
       </div>
       <footer className="w-full py-4 text-center">
-        <p className="text-sm text-muted-foreground">Open Source Project by Zohaib</p>
+        <p className="text-sm text-muted-foreground">A project by Zohaib</p>
       </footer>
     </>
   );

@@ -9,7 +9,7 @@ import { SearchProvider } from "@/context/search-provider";
 
 const SITE_URL = "https://web-platform-xi-inky.vercel.app";
 const DESCRIPTION =
-  "Your universe of streaming. An open source movie streaming web app.";
+  "Your universe of streaming. A movie streaming web app.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
