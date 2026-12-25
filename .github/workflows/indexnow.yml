@@ -11,7 +11,7 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     env:
-      HOST: web-platform-xi-inky.vercel.app
+      HOST: streamverse.zohaibbaig.com
       KEY: 6b266dbddb1a99d9dba1d27132fff572
     steps:
       - name: Wait for the site to redeploy

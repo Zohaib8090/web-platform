@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const SITE_URL = "https://web-platform-xi-inky.vercel.app";
+const SITE_URL = "https://streamverse.zohaibbaig.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return ["/", "/search", "/watchlist"].map((path) => ({

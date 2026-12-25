@@ -7,7 +7,7 @@ import Header from "@/components/header";
 import { cn } from "@/lib/utils";
 import { SearchProvider } from "@/context/search-provider";
 
-const SITE_URL = "https://web-platform-xi-inky.vercel.app";
+const SITE_URL = "https://streamverse.zohaibbaig.com";
 const DESCRIPTION =
   "Your universe of streaming. An open source movie streaming web app.";
 
